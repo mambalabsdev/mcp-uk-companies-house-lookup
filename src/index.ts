@@ -214,7 +214,7 @@ server.registerTool(
       "Look up UK companies on the public Companies House register by company number or by company name search. Returns one row per company with status, type, incorporation date, registered office address, SIC codes, previous names, and accounts and confirmation statement dates; with officers on, one row per officer appointment; with filings on, one row per filing history entry.",
     annotations: {
       title: "Look up UK companies on Companies House",
-      readOnlyHint: true,
+      readOnlyHint: false,
       destructiveHint: false,
       idempotentHint: true,
       openWorldHint: true,
