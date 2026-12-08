@@ -1,0 +1,25 @@
+{
+  "name": "mcp-uk-companies-house-lookup",
+  "version": "1.0.4",
+  "description": "MCP server for UK Companies House Lookup: UK company, officer, and filing data from the public register.",
+  "mcpServers": {
+    "mcp-uk-companies-house-lookup": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-uk-companies-house-lookup"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${APIFY_TOKEN}"
+      }
+    }
+  },
+  "settings": [
+    {
+      "name": "APIFY_TOKEN",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "envVar": "APIFY_TOKEN",
+      "sensitive": true
+    }
+  ]
+}
