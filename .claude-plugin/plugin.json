@@ -1,0 +1,52 @@
+{
+  "name": "mamba-uk-companies-house-lookup",
+  "displayName": "UK Companies House Lookup",
+  "version": "1.0.4",
+  "description": "MCP server for UK Companies House Lookup: UK company, officer, and filing data from the public register.",
+  "author": {
+    "name": "Mamba Labs",
+    "email": "labs@mambamindsetgrowth.com",
+    "url": "https://mambabuilt.com"
+  },
+  "homepage": "https://mambabuilt.com/servers/uk-companies-house-lookup",
+  "repository": "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup",
+  "license": "MIT",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "companies-house",
+    "uk",
+    "company-data",
+    "company-register",
+    "directors",
+    "officers",
+    "kyb",
+    "scraper",
+    "apify",
+    "mcp"
+  ],
+  "icon": "./logo.png",
+  "documentationUrl": "https://mambabuilt.com/servers/uk-companies-house-lookup",
+  "supportUrl": "https://github.com/mambalabsdev/mcp-uk-companies-house-lookup/issues",
+  "userConfig": {
+    "apify_token": {
+      "type": "string",
+      "title": "Apify API token",
+      "description": "Apify API token from https://console.apify.com/account/integrations",
+      "sensitive": true,
+      "required": true
+    }
+  },
+  "mcpServers": {
+    "mamba-uk-companies-house-lookup": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "@mambalabsdev/mcp-uk-companies-house-lookup@1.0.4"
+      ],
+      "env": {
+        "APIFY_TOKEN": "${user_config.apify_token}"
+      }
+    }
+  }
+}

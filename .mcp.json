@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-uk-companies-house-lookup"
+        "@mambalabsdev/mcp-uk-companies-house-lookup@1.0.4"
       ],
       "env": {
         "APIFY_TOKEN": "your-apify-token"
