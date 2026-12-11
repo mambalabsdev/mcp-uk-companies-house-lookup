@@ -4,6 +4,8 @@
 
 An MCP server for the Mamba Labs UK Companies House Lookup actor on Apify. UK company register data as rows.
 
+![UK Companies House Lookup output sample](docs/screenshots/uk-companies-house-lookup.png)
+
 ## What's Inside
 
 - [What it does](#what-it-does)
