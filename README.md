@@ -18,7 +18,7 @@ An MCP server for the Mamba Labs UK Companies House Lookup actor on Apify. UK co
 
 ## What it does
 
-Takes Companies House company numbers or company names and returns one row per company with status, type, dates, registered office, SIC codes, and accounts and confirmation statement dates. Officers and filing history add one row per appointment and per filing.
+Takes Companies House company numbers or company names and returns one row per company with status, type, dates, registered office, SIC codes, accounts and confirmation statement dates, and a distress flag (`distress_flag`, `distress_reasons`) for overdue filings, a proposal to strike off, an insolvency status, or a dissolved company. Officers and filing history add one row per appointment and per filing.
 
 All of the work runs on Apify. This package is a thin client that starts the actor run, waits for it, and hands back the dataset rows.
 
