@@ -1,7 +1,7 @@
 {
   "name": "mamba-uk-companies-house-lookup",
   "displayName": "UK Companies House Lookup",
-  "version": "1.0.4",
+  "version": "1.0.6",
   "description": "MCP server for UK Companies House Lookup: UK company, officer, and filing data from the public register.",
   "author": {
     "name": "Mamba Labs",
@@ -42,7 +42,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "@mambalabsdev/mcp-uk-companies-house-lookup@1.0.4"
+        "@mambalabsdev/mcp-uk-companies-house-lookup@1.0.6"
       ],
       "env": {
         "APIFY_TOKEN": "${user_config.apify_token}"
